@@ -98,7 +98,7 @@ function Store() {
 
             <Snackbar
                 open={open}
-                autoHideDuration={2000}
+                autoHideDuration={3000}
                 onClose={() => setOpen(false)}
                 anchorOrigin={{ vertical: "top", horizontal: "center" }}
             >

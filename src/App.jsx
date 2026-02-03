@@ -1,6 +1,5 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
-import Try from "./components/Try";
 import Navbar from "./components/Navbar";
 import Home from "./components/Home";
 import Detail from "./components/Detail";

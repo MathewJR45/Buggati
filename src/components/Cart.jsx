@@ -5,6 +5,7 @@ import { useNavigate } from "react-router-dom";
 import { useEffect } from "react";
 function Cart() {
   const navigate = useNavigate();
+const [open, setOpen] = useState(false);
 
   const {
     cartItems,

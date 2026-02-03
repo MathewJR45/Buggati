@@ -125,7 +125,7 @@ function Store() {
                 </Grid>
                 <Grid item xs={12} md={4}>
                     <Typography fontSize={20} >Fast & Free Shipping <BsBoxSeam /></Typography>
-                    <Typography fontSize={12}>Free shipping on orders above Rs.499</Typography>
+                    <Typography fontSize={12}>Free shipping on orders above Rs.499 in india  </Typography>
                 </Grid>
                 <Grid item xs={12} md={4}>
                     <Typography fontSize={20}>Secure Payment <RiSecurePaymentLine /></Typography>
